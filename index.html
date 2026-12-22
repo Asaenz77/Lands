@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Notaría Pública 147 en San Pedro Garza García, Nuevo León. Servicios notariales inmobiliarios, mercantiles, corporativos y civiles en Av. Vasconcelos 114, Santa Engracia." />
+<link rel="icon" href="data:," />
+<title>Notaría Pública 147 — San Pedro Garza García</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f5f7; --surface:#ffffff; --surface-2:#e9edf2;
+    --ink:#16233a; --ink-soft:#42506a; --muted:#68758c;
+    --navy:#12233f; --navy-2:#1b3358; --gold:#a98548; --gold-soft:#d8c49a;
+    --line:#d7dde6; --line-strong:#b9c3d2;
+    --hero-ink:#f4f1e8; --hero-soft:#c9d2e2;
+    --shadow:0 18px 45px rgba(18,35,63,.14);
+    --radius:18px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c1322; --surface:#141f33; --surface-2:#1a2942;
+      --ink:#edf0f5; --ink-soft:#c3ccdc; --muted:#97a4ba;
+      --navy:#0a1628; --navy-2:#13263f; --gold:#c9a35f; --gold-soft:#8a7348;
+      --line:#263650; --line-strong:#3a4f70;
+      --shadow:0 18px 45px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none !important} }
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Libre Franklin",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:16.5px; line-height:1.6;
+    padding-bottom:calc(max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)) + 0px);
+  }
+  a{color:inherit}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+  h1,h2,h3,.serif{font-family:"Cormorant Garamond",Georgia,serif}
+  h2{font-size:clamp(2rem,4.4vw,3rem);line-height:1.08;margin:0 0 14px;font-weight:600;letter-spacing:.01em}
+  .lede{color:var(--ink-soft);max-width:62ch;margin:0}
+  section{padding:76px 0}
+  .eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:0 0 12px}
+  .rule{width:56px;height:3px;background:var(--gold);border-radius:2px;margin:0 0 22px}
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    position:sticky;top:0;z-index:50;
+    background:color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar-in{display:flex;align-items:center;gap:18px;min-height:60px}
+  .brand{display:flex;align-items:baseline;gap:10px;text-decoration:none;white-space:nowrap}
+  .brand .num{font-family:"Cormorant Garamond",serif;font-size:1.9rem;font-weight:700;color:var(--gold);line-height:1}
+  .brand .name{font-weight:700;letter-spacing:.04em;font-size:.92rem;text-transform:uppercase}
+  .brand .place{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  nav.main{margin-left:auto;display:flex;gap:4px;align-items:center}
+  nav.main a{text-decoration:none;font-size:.92rem;font-weight:600;color:var(--ink-soft);padding:10px 12px;border-radius:10px;min-height:40px;display:inline-flex;align-items:center}
+  nav.main a:hover{color:var(--ink);background:var(--surface-2)}
+  .call-btn{
+    margin-left:8px;background:var(--navy);color:#fff !important;text-decoration:none;
+    font-weight:700;font-size:.92rem;padding:11px 18px;border-radius:999px;min-height:44px;
+    display:inline-flex;align-items:center;gap:8px;border:1px solid var(--navy);
+  }
+  @media (prefers-color-scheme: dark){ .call-btn{background:var(--gold);border-color:var(--gold);color:#14100a !important} }
+  .call-btn:hover{filter:brightness(1.12)}
+
+  /* ---------- hero ---------- */
+  .hero{
+    background:
+      radial-gradient(900px 480px at 88% -10%, rgba(169,133,72,.28), transparent 60%),
+      linear-gradient(150deg, var(--navy-2), var(--navy) 62%);
+    color:var(--hero-ink); padding:72px 0 84px; position:relative; overflow:hidden;
+  }
+  .hero::after{
+    content:"147"; position:absolute; right:-1.5rem; bottom:-7.5rem;
+    font-family:"Cormorant Garamond",serif; font-size:24rem; font-weight:700; line-height:1;
+    color:transparent; -webkit-text-stroke:1px rgba(216,196,154,.16); pointer-events:none;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.25fr .85fr;gap:52px;position:relative;z-index:1;align-items:start}
+  .hero .eyebrow{color:var(--gold-soft)}
+  .hero h1{font-size:clamp(2.7rem,6vw,4.4rem);line-height:1.02;margin:0 0 20px;font-weight:600}
+  .hero h1 em{font-style:italic;color:var(--gold-soft)}
+  .hero p.sub{color:var(--hero-soft);font-size:1.12rem;max-width:56ch;margin:0 0 30px}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;min-height:50px;padding:13px 24px;
+    border-radius:999px;text-decoration:none;font-weight:700;font-size:.98rem;
+    border:1px solid transparent;transition:filter .15s ease, background .15s ease;
+  }
+  .btn-gold{background:var(--gold);color:#171207}
+  .btn-gold:hover{filter:brightness(1.1)}
+  .btn-ghost{border-color:rgba(244,241,232,.4);color:var(--hero-ink)}
+  .btn-ghost:hover{background:rgba(244,241,232,.1)}
+  .btn-navy{background:var(--navy);color:#fff}
+  @media (prefers-color-scheme: dark){ .btn-navy{background:var(--gold);color:#171207} }
+  .btn-navy:hover{filter:brightness(1.15)}
+  .btn-outline{border-color:var(--line-strong);color:var(--ink)}
+  .btn-outline:hover{background:var(--surface-2)}
+
+  .hero-card{
+    background:rgba(255,255,255,.06);border:1px solid rgba(216,196,154,.35);
+    border-radius:var(--radius);padding:28px;backdrop-filter:blur(4px);
+  }
+  .hero-card h2{font-size:1.55rem;margin:0 0 4px;color:var(--hero-ink)}
+  .hero-card .role{color:var(--gold-soft);font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin:0 0 18px}
+  .hero-card dl{margin:0;display:grid;gap:14px}
+  .hero-card dt{font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:2px}
+  .hero-card dd{margin:0;color:var(--hero-ink)}
+  .hero-card dd a{color:var(--hero-ink);text-decoration:none;border-bottom:1px solid rgba(216,196,154,.5);padding:2px 0}
+  .hero-card dd a:hover{border-bottom-color:var(--gold-soft)}
+  .hero-card .divider{height:1px;background:rgba(216,196,154,.3);margin:20px 0}
+
+  .areas-strip{border-bottom:1px solid var(--line);background:var(--surface)}
+  .areas-strip .wrap{display:flex;flex-wrap:wrap;gap:10px 26px;padding-top:18px;padding-bottom:18px;align-items:center}
+  .areas-strip span{font-size:.86rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft)}
+  .areas-strip span::before{content:"◆";color:var(--gold);font-size:.55rem;margin-right:10px;vertical-align:2px}
+
+  /* ---------- destacados ---------- */
+  .dest-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;margin-top:38px}
+  .dest{
+    display:grid;grid-template-columns:56px 1fr;gap:18px;padding:26px 6px;
+    border-top:1px solid var(--line);text-decoration:none;border-radius:6px;
+  }
+  .dest:hover{background:var(--surface)}
+  .dest .n{font-family:"Cormorant Garamond",serif;font-size:2.1rem;font-weight:600;color:var(--gold);line-height:1;padding-top:2px}
+  .dest h3{margin:0 0 6px;font-size:1.5rem;font-weight:600;line-height:1.15}
+  .dest p{margin:0;color:var(--ink-soft);font-size:.97rem}
+  .dest .tag{display:inline-block;margin-top:10px;font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+
+  /* ---------- servicios ---------- */
+  .servicios{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .tabs{display:flex;flex-wrap:wrap;gap:10px;margin:34px 0 8px}
+  .tab{
+    appearance:none;border:1px solid var(--line-strong);background:transparent;color:var(--ink-soft);
+    font:inherit;font-weight:600;font-size:.95rem;padding:12px 20px;border-radius:999px;cursor:pointer;min-height:48px;
+    transition:background .15s ease,color .15s ease,border-color .15s ease;
+  }
+  .tab:hover{border-color:var(--gold);color:var(--ink)}
+  .tab[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+  @media (prefers-color-scheme: dark){ .tab[aria-selected="true"]{background:var(--gold);border-color:var(--gold);color:#171207} }
+  .panel{padding:30px 0 6px}
+  .panel[hidden]{display:none}
+  .panel-grid{display:grid;grid-template-columns:.9fr 1.6fr;gap:44px}
+  .panel h3{font-size:2rem;margin:0 0 10px;font-weight:600;line-height:1.1}
+  .panel .panel-desc{color:var(--ink-soft);margin:0}
+  .svc-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 34px}
+  .svc-list li{
+    padding:13px 2px;border-bottom:1px solid var(--line);font-weight:500;
+    display:flex;gap:12px;align-items:baseline;
+  }
+  .svc-list li::before{content:"§";color:var(--gold);font-family:"Cormorant Garamond",serif;font-weight:700;font-size:1.15rem}
+  .note{margin-top:26px;color:var(--muted);font-size:.93rem;max-width:72ch}
+
+  /* ---------- proceso ---------- */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:40px}
+  .step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+  .step .n{
+    width:44px;height:44px;border-radius:50%;border:1.5px solid var(--gold);color:var(--gold);
+    display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-size:1.4rem;font-weight:700;margin-bottom:16px;
+  }
+  .step h3{margin:0 0 8px;font-size:1.45rem;font-weight:600}
+  .step p{margin:0;color:var(--ink-soft);font-size:.97rem}
+
+  /* ---------- misión ---------- */
+  .mision{background:linear-gradient(150deg,var(--navy-2),var(--navy) 65%);color:var(--hero-ink)}
+  .mision .eyebrow{color:var(--gold-soft)}
+  .mision blockquote{
+    margin:0;font-family:"Cormorant Garamond",serif;font-size:clamp(1.45rem,3vw,2.05rem);
+    line-height:1.42;font-weight:500;max-width:58ch;
+  }
+  .mision blockquote::before{content:"“";color:var(--gold-soft)}
+  .mision blockquote::after{content:"”";color:var(--gold-soft)}
+  .people{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:52px}
+  .person{border-top:1px solid rgba(216,196,154,.4);padding-top:22px}
+  .person .role{font-size:.76rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-soft);margin:0 0 8px}
+  .person h3{margin:0 0 8px;font-size:1.8rem;font-weight:600;line-height:1.15}
+  .person p{margin:0;color:var(--hero-soft);font-size:.97rem;max-width:44ch}
+
+  /* ---------- ubicación / contacto ---------- */
+  .contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;margin-top:38px;align-items:start}
+  .addr-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow)}
+  .addr-card .big{font-family:"Cormorant Garamond",serif;font-size:1.9rem;font-weight:600;line-height:1.2;margin:0 0 6px}
+  .addr-card p{margin:0 0 4px;color:var(--ink-soft)}
+  .addr-card .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+  .phones{list-style:none;margin:0;padding:0}
+  .phones li{border-bottom:1px solid var(--line)}
+  .phones a{
+    display:flex;justify-content:space-between;align-items:center;gap:16px;
+    padding:15px 4px;text-decoration:none;min-height:54px;font-weight:600;font-size:1.05rem;
+  }
+  .phones a small{font-weight:600;color:var(--muted);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
+  .phones a:hover{color:var(--gold)}
+  .mail-line{margin-top:20px;color:var(--ink-soft)}
+  .mail-line a{font-weight:700;text-decoration:none;border-bottom:1px solid var(--gold);padding:2px 0}
+  .mail-line a:hover{color:var(--gold)}
+
+  /* ---------- faq ---------- */
+  .faq{max-width:820px;margin-top:36px}
+  details{border-top:1px solid var(--line)}
+  details:last-child{border-bottom:1px solid var(--line)}
+  summary{
+    cursor:pointer;list-style:none;padding:20px 4px;font-weight:600;font-size:1.05rem;min-height:56px;
+    display:flex;justify-content:space-between;align-items:center;gap:18px;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-family:"Cormorant Garamond",serif;font-size:1.7rem;color:var(--gold);line-height:1}
+  details[open] summary::after{content:"–"}
+  details p{margin:0 4px 22px;color:var(--ink-soft);max-width:68ch}
+
+  footer{border-top:1px solid var(--line);padding:44px 0 110px;color:var(--muted);font-size:.92rem}
+  footer .f-grid{display:flex;flex-wrap:wrap;gap:18px 48px;justify-content:space-between}
+  footer p{margin:0;max-width:62ch}
+  footer .f-brand{font-family:"Cormorant Garamond",serif;font-size:1.4rem;color:var(--ink);font-weight:600}
+
+  .mobile-call{
+    display:none;position:fixed;left:14px;right:14px;z-index:60;
+    bottom:calc(max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)) + 12px);
+    background:var(--navy);color:#fff;text-decoration:none;font-weight:700;text-align:center;
+    padding:16px;border-radius:999px;box-shadow:var(--shadow);min-height:56px;
+  }
+  @media (prefers-color-scheme: dark){ .mobile-call{background:var(--gold);color:#171207} }
+
+  @media (max-width:900px){
+    .hero-grid,.panel-grid,.contact-grid{grid-template-columns:1fr}
+    .dest-grid,.people{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+    nav.main a:not(.call-btn){display:none}
+    .hero{padding:52px 0 64px}
+    .hero::after{font-size:15rem;bottom:-4.5rem}
+    section{padding:56px 0}
+    .mobile-call{display:block}
+  }
+  @media (max-width:560px){
+    .svc-list{grid-template-columns:1fr}
+    .brand .place{display:none}
+    .call-btn span{display:none}
+    .dest{grid-template-columns:42px 1fr;gap:12px}
+    .hero-card,.addr-card,.step{padding:24px 20px}
+  }
+  @media print{
+    .topbar,.mobile-call,.hero-ctas,.addr-card .ctas{display:none !important}
+    .panel[hidden]{display:block}
+    body{background:#fff}
+    section{padding:28px 0}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#inicio" aria-label="Notaría Pública 147, inicio">
+      <span class="num">147</span>
+      <span><span class="name">Notaría Pública</span><span class="place">San Pedro Garza García, N.L.</span></span>
+    </a>
+    <nav class="main" aria-label="Secciones">
+      <a href="#destacados">Destacados</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#mision">Misión</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a class="call-btn" href="tel:+528183358336">☎ <span>81 8335-8336</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Notaría Pública 147 · San Pedro Garza García</p>
+        <h1>Certeza jurídica para tus actos <em>más importantes</em></h1>
+        <p class="sub">Compraventas, testamentos, poderes, constitución de sociedades y demás actos notariales, con asesoría en derecho civil, familiar, mercantil, inmobiliario, corporativo, fiscal, bancario y fiduciario.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-gold" href="tel:+528183358336">☎ Llamar a la notaría</a>
+          <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="Datos de la notaría">
+        <p class="role">Titular</p>
+        <h2>Lic. Luis Carlos Treviño Berchelmann</h2>
+        <div class="divider"></div>
+        <dl>
+          <div>
+            <dt>Dirección</dt>
+            <dd>Av. Vasconcelos #114, Col. Santa Engracia,<br>San Pedro Garza García, N.L., C.P. 66267</dd>
+          </div>
+          <div>
+            <dt>Teléfono</dt>
+            <dd><a href="tel:+528183358336">81 8335-8336</a></dd>
+          </div>
+          <div>
+            <dt>Correo</dt>
+            <dd><a href="mailto:lcguerra@notaria147.com">lcguerra@notaria147.com</a></dd>
+          </div>
+        </dl>
+      </aside>
+    </div>
+  </div>
+
+  <div class="areas-strip" aria-label="Áreas de asesoría">
+    <div class="wrap">
+      <span>Civil</span><span>Familiar</span><span>Mercantil</span><span>Inmobiliario</span>
+      <span>Corporativo</span><span>Fiscal</span><span>Bancario</span><span>Fiduciario</span>
+    </div>
+  </div>
+
+  <!-- DESTACADOS / TENDENCIAS -->
+  <section id="destacados">
+    <div class="wrap">
+      <p class="eyebrow">Temas destacados del ramo</p>
+      <h2>Lo que hoy más se busca en una notaría</h2>
+      <p class="lede">Seis frentes donde una buena asesoría notarial marca la diferencia. Si tu caso entra en alguno, vale la pena platicarlo antes de firmar nada.</p>
+
+      <div class="dest-grid">
+        <a class="dest" href="#servicios" data-goto-tab="civil">
+          <span class="n">01</span>
+          <span>
+            <h3>Testamento y protección patrimonial familiar</h3>
+            <p>Dejar por escrito quién hereda qué evita conflictos y trámites largos para tu familia. Incluye sucesiones testamentarias e intestamentarias.</p>
+            <span class="tag">Derecho civil</span>
+          </span>
+        </a>
+        <a class="dest" href="#servicios" data-goto-tab="inmobiliario">
+          <span class="n">02</span>
+          <span>
+            <h3>Compraventa segura y prevención de fraude inmobiliario</h3>
+            <p>Verificar la propiedad, los gravámenes y la identidad de las partes antes de escriturar es la mejor defensa contra fraudes en bienes raíces.</p>
+            <span class="tag">Derecho inmobiliario</span>
+          </span>
+        </a>
+        <a class="dest" href="#servicios" data-goto-tab="mercantil">
+          <span class="n">03</span>
+          <span>
+            <h3>Constitución de empresas y gobierno corporativo</h3>
+            <p>Crear tu sociedad, protocolizar actas de asamblea y consejo, y mantener en orden fusiones, escisiones y transformaciones.</p>
+            <span class="tag">Mercantil y corporativo</span>
+          </span>
+        </a>
+        <a class="dest" href="#servicios" data-goto-tab="civil">
+          <span class="n">04</span>
+          <span>
+            <h3>Poderes y voluntad anticipada</h3>
+            <p>Designar a quién puede actuar por ti —y revocar ese poder cuando ya no lo necesites— con plena validez legal.</p>
+            <span class="tag">Derecho civil</span>
+          </span>
+        </a>
+        <a class="dest" href="#servicios" data-goto-tab="otros">
+          <span class="n">05</span>
+          <span>
+            <h3>Apostilla y legalización para trámites internacionales</h3>
+            <p>Documentos que van a usarse fuera de México necesitan apostillamiento o legalización para ser reconocidos en el extranjero.</p>
+            <span class="tag">Trámites internacionales</span>
+          </span>
+        </a>
+        <a class="dest" href="#servicios" data-goto-tab="inmobiliario">
+          <span class="n">06</span>
+          <span>
+            <h3>Fideicomisos</h3>
+            <p>Una figura versátil para administrar patrimonio, garantizar obligaciones y estructurar proyectos inmobiliarios y de inversión.</p>
+            <span class="tag">Patrimonio e inversión</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios" class="servicios">
+    <div class="wrap">
+      <p class="eyebrow">Servicios</p>
+      <h2>Servicios notariales por área</h2>
+      <p class="lede">El catálogo de actos que atiende la notaría, agrupado por materia. Si no encuentras tu trámite en la lista, llámanos: es muy probable que también se pueda hacer aquí.</p>
+
+      <div class="tabs" role="tablist" aria-label="Áreas de servicio">
+        <button class="tab" role="tab" id="tab-inmobiliario" aria-controls="panel-inmobiliario" aria-selected="true" data-tab="inmobiliario">Inmobiliario</button>
+        <button class="tab" role="tab" id="tab-mercantil" aria-controls="panel-mercantil" aria-selected="false" data-tab="mercantil">Mercantil y corporativo</button>
+        <button class="tab" role="tab" id="tab-civil" aria-controls="panel-civil" aria-selected="false" data-tab="civil">Civil</button>
+        <button class="tab" role="tab" id="tab-otros" aria-controls="panel-otros" aria-selected="false" data-tab="otros">Otros servicios</button>
+        <button class="tab" role="tab" id="tab-propiedad" aria-controls="panel-propiedad" aria-selected="false" data-tab="propiedad">Propiedad intelectual</button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-inmobiliario" aria-labelledby="tab-inmobiliario">
+        <div class="panel-grid">
+          <div>
+            <h3>Derecho inmobiliario</h3>
+            <p class="panel-desc">Escrituración y operaciones sobre bienes inmuebles, desde la compraventa de tu casa hasta fideicomisos e hipotecas.</p>
+          </div>
+          <ul class="svc-list">
+            <li>Compraventa</li>
+            <li>Donación</li>
+            <li>Permuta</li>
+            <li>Condominios</li>
+            <li>Aportación a sociedades</li>
+            <li>Adjudicaciones por herencia</li>
+            <li>Adjudicaciones por remate judicial</li>
+            <li>Fideicomisos</li>
+            <li>Hipotecas</li>
+            <li>Mutuos y prendas</li>
+            <li>Fusión y subdivisión de predios</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-mercantil" aria-labelledby="tab-mercantil" hidden>
+        <div class="panel-grid">
+          <div>
+            <h3>Derecho mercantil y corporativo</h3>
+            <p class="panel-desc">La vida legal de tu empresa: desde su constitución hasta su liquidación, pasando por actas y poderes.</p>
+          </div>
+          <ul class="svc-list">
+            <li>Constitución de sociedades</li>
+            <li>Fusión</li>
+            <li>Escisión</li>
+            <li>Transformación</li>
+            <li>Liquidación</li>
+            <li>Protocolización de actas de asamblea y consejo</li>
+            <li>Otorgamiento de poderes</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-civil" aria-labelledby="tab-civil" hidden>
+        <div class="panel-grid">
+          <div>
+            <h3>Derecho civil</h3>
+            <p class="panel-desc">Actos personales y familiares con plena validez: testamentos, sucesiones, poderes y contratos.</p>
+          </div>
+          <ul class="svc-list">
+            <li>Testamentos</li>
+            <li>Poderes</li>
+            <li>Revocación de poderes</li>
+            <li>Sucesiones testamentarias</li>
+            <li>Sucesiones intestamentarias</li>
+            <li>Cesiones de derechos</li>
+            <li>Contratos</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-otros" aria-labelledby="tab-otros" hidden>
+        <div class="panel-grid">
+          <div>
+            <h3>Otros servicios notariales</h3>
+            <p class="panel-desc">Fe pública y certificaciones para el día a día: copias, ratificaciones, notificaciones y documentos para el extranjero.</p>
+          </div>
+          <ul class="svc-list">
+            <li>Cotejo de documentos y copias certificadas</li>
+            <li>Notificaciones</li>
+            <li>Interpelaciones</li>
+            <li>Fe de derechos</li>
+            <li>Ratificaciones</li>
+            <li>Declaraciones</li>
+            <li>Apostillamientos</li>
+            <li>Legalizaciones</li>
+            <li>Conciliación y mediación</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-propiedad" aria-labelledby="tab-propiedad" hidden>
+        <div class="panel-grid">
+          <div>
+            <h3>Propiedad intelectual y más</h3>
+            <p class="panel-desc">Protección de tus creaciones y marcas, además de asesoría en planeación urbana y sistemas de financiamiento.</p>
+          </div>
+          <ul class="svc-list">
+            <li>Registro de marcas</li>
+            <li>Nombres comerciales</li>
+            <li>Avisos comerciales</li>
+            <li>Patentes</li>
+            <li>Planeación urbana</li>
+            <li>Sistemas de financiamiento</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="note">Los requisitos, costos y tiempos varían según el acto y la documentación de cada caso. Llama a la notaría para confirmar qué necesitas llevar antes de tu visita.</p>
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">Cómo empezar</p>
+      <h2>Tu trámite, en tres pasos</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="n">1</div>
+          <h3>Cuéntanos tu caso</h3>
+          <p>Llama al <a href="tel:+528183358336">81 8335-8336</a> o escribe al correo de la notaría y explica qué acto necesitas realizar.</p>
+        </div>
+        <div class="step">
+          <div class="n">2</div>
+          <h3>Revisión de documentos</h3>
+          <p>Te confirmamos la lista exacta de documentos y requisitos para tu trámite, para que no des vueltas de más.</p>
+        </div>
+        <div class="step">
+          <div class="n">3</div>
+          <h3>Firma ante notario</h3>
+          <p>Con todo en orden, el acto se otorga y firma en la notaría, en Av. Vasconcelos #114, Santa Engracia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISIÓN -->
+  <section id="mision" class="mision">
+    <div class="wrap">
+      <p class="eyebrow">Nuestra misión</p>
+      <blockquote>Procurar como NOTARÍA PÚBLICA, una certeza jurídica amplia y especializada para cumplir con los principios de legalidad y autenticidad de los actos y hechos que nos sean encomendados. Mediante la asesoría jurídica en las diferentes ramas del derecho civil, familiar, mercantil, inmobiliario, corporativo, fiscal, bancario, fiduciario; habiendo diseñado las mejores estrategias a fin de brindar un servicio notarial con calidad, contando con un soporte técnico jurídico-digital para lograr un alto grado de eficiencia en las diferentes operaciones en que intervengamos en favor de nuestros clientes.</blockquote>
+
+      <div class="people">
+        <div class="person">
+          <p class="role">Notario titular</p>
+          <h3>Lic. Luis Carlos Treviño Berchelmann</h3>
+          <p>Titular de la Notaría Pública No. 147, con sede en San Pedro Garza García, Nuevo León.</p>
+        </div>
+        <div class="person">
+          <p class="role">Notario suplente</p>
+          <h3>Francisco Villegas Ferrara</h3>
+          <p>Designado notario suplente el 11 de diciembre de 2026, según publicación en el Periódico Oficial del Estado de Nuevo León.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UBICACIÓN Y CONTACTO -->
+  <section id="ubicacion">
+    <div class="wrap">
+      <p class="eyebrow">Ubicación y contacto</p>
+      <h2>En Av. Vasconcelos, Santa Engracia</h2>
+      <p class="lede">La notaría se encuentra sobre una de las avenidas principales de San Pedro Garza García. Llámanos para agendar tu visita y confirmar requisitos.</p>
+
+      <div class="contact-grid">
+        <div class="addr-card">
+          <p class="big">Av. Vasconcelos #114</p>
+          <p>Colonia Santa Engracia</p>
+          <p>San Pedro Garza García, Nuevo León</p>
+          <p>C.P. 66267</p>
+          <div class="ctas">
+            <a class="btn btn-navy" href="https://www.google.com/maps/search/?api=1&amp;query=Notar%C3%ADa%20P%C3%BAblica%20147%2C%20Av.%20Vasconcelos%20%23114%2C%20Colonia%20Santa%20Engracia%2C%20San%20Pedro%20Garza%20Garc%C3%ADa%2C%20Nuevo%20Le%C3%B3n%2C%20M%C3%A9xico" target="_blank" rel="noopener">Abrir en Maps</a>
+            <a class="btn btn-outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=Notar%C3%ADa%20P%C3%BAblica%20147%2C%20Av.%20Vasconcelos%20%23114%2C%20Colonia%20Santa%20Engracia%2C%20San%20Pedro%20Garza%20Garc%C3%ADa%2C%20Nuevo%20Le%C3%B3n%2C%20M%C3%A9xico" target="_blank" rel="noopener">Cómo llegar</a>
+          </div>
+        </div>
+
+        <div>
+          <ul class="phones">
+            <li><a href="tel:+528183358336"><span>81 8335-8336</span><small>Principal</small></a></li>
+            <li><a href="tel:+528183359661"><span>81 8335-9661</span><small>Teléfono</small></a></li>
+            <li><a href="tel:+528183358579"><span>81 8335-8579</span><small>Teléfono</small></a></li>
+            <li><a href="tel:+528117690371"><span>81 1769-0371</span><small>Teléfono</small></a></li>
+            <li><a href="tel:+528117690372"><span>81 1769-0372</span><small>Teléfono</small></a></li>
+          </ul>
+          <p class="mail-line">Correo: <a href="mailto:lcguerra@notaria147.com">lcguerra@notaria147.com</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <p class="eyebrow">Preguntas frecuentes</p>
+      <h2>Antes de tu visita</h2>
+      <div class="faq">
+        <details>
+          <summary>¿Qué documentos necesito llevar?</summary>
+          <p>Depende del acto: no es lo mismo una compraventa que un testamento o la constitución de una sociedad. Llama al 81 8335-8336 y te confirmamos la lista exacta para tu caso, para que tu visita sea una sola.</p>
+        </details>
+        <details>
+          <summary>¿Cuánto cuesta un trámite notarial?</summary>
+          <p>El costo varía según el tipo de acto, el valor de la operación y los derechos e impuestos que apliquen. La notaría te puede cotizar tu caso concreto por teléfono o correo, sin compromiso.</p>
+        </details>
+        <details>
+          <summary>¿Dónde está la notaría?</summary>
+          <p>En Av. Vasconcelos #114, Colonia Santa Engracia, San Pedro Garza García, Nuevo León, C.P. 66267. Puedes abrir la ubicación en Maps desde la sección de contacto de esta página.</p>
+        </details>
+        <details>
+          <summary>Mi documento se usará fuera de México, ¿qué necesito?</summary>
+          <p>Generalmente apostillamiento o legalización, según el país de destino. La notaría ofrece ambos servicios; llama para confirmar cuál aplica a tu documento.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap f-grid">
+    <div>
+      <p class="f-brand">Notaría Pública 147</p>
+      <p>Av. Vasconcelos #114, Col. Santa Engracia, San Pedro Garza García, N.L., C.P. 66267 · <a href="tel:+528183358336">81 8335-8336</a></p>
+    </div>
+    <p>Propuesta de página web elaborada con información del sitio anterior de la notaría y fuentes públicas. Antes de publicarla oficialmente conviene confirmar horarios de atención, teléfonos y demás datos de contacto.</p>
+  </div>
+</footer>
+
+<a class="mobile-call" href="tel:+528183358336">☎ Llamar · 81 8335-8336</a>
+
+<script>
+(function(){
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  function selectTab(name, focus){
+    tabs.forEach(function(t){
+      var on = t.getAttribute('data-tab') === name;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      var panel = document.getElementById('panel-' + t.getAttribute('data-tab'));
+      if (panel) panel.hidden = !on;
+      if (on && focus) t.focus();
+    });
+  }
+  tabs.forEach(function(t, i){
+    t.addEventListener('click', function(){ selectTab(t.getAttribute('data-tab'), false); });
+    t.addEventListener('keydown', function(e){
+      var next = null;
+      if (e.key === 'ArrowRight') next = tabs[(i + 1) % tabs.length];
+      if (e.key === 'ArrowLeft') next = tabs[(i - 1 + tabs.length) % tabs.length];
+      if (next){ e.preventDefault(); selectTab(next.getAttribute('data-tab'), true); }
+    });
+  });
+  // Los temas destacados abren directamente su área de servicios.
+  document.querySelectorAll('[data-goto-tab]').forEach(function(link){
+    link.addEventListener('click', function(){
+      selectTab(link.getAttribute('data-goto-tab'), false);
+    });
+  });
+})();
+</script>
+</body>
+</html>
